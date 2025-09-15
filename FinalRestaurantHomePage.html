@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>My Restaurant</title>
+</head>
+<style>
+    body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+
+/* Header styles */
+header {
+	
+	color: white;
+	padding: 20px;
+	background-color: #000066;
+}
+nav a {
+	color: white;
+	text-decoration: none;
+	margin-right: 20px;
+}
+nav a:hover {
+	color: #000066;
+}
+
+/* Main section styles */
+main {
+	background-color: white;
+	padding: 50px;
+	text-align: center;
+}
+main h2 {
+	color: #333;
+	font-size: 36px;
+	margin-bottom: 1px;
+}
+main p {
+	color: solid black;
+	font-size: 18px;
+	line-height: 1.5;
+	margin-bottom: 50px;
+}
+main img {
+	max-width: 75%;
+	height: auto;
+	margin-top: 5px;
+	box-shadow: 0px 0px 10px #333;
+}
+
+/* Menu section styles */
+section {
+	display: flex;
+	flex-wrap: wrap;
+	background-color: #fff;
+	padding: 50px;
+}
+.menu-item {
+	flex-basis: 30%;
+	margin-bottom: 50px;
+	box-shadow: 0px 0px 10px #999;
+	padding: 20px;
+	text-align: center;
+}
+.menu-item img {
+	max-width: 100%;
+	height: auto;
+	margin-bottom: 20px;
+object-fit: cover;
+}
+.menu-item h3 {
+	color: #333;
+	font-size: 24px;
+	margin-bottom: 10px;
+}
+.menu-item p {
+	color: #666;
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+
+.menu-table img{
+width: 60%;
+height:auto;
+padding: 10px;
+margin-bottom: 10px;
+table-layout: fixed;
+}
+
+
+.menu-table td, .menu-table th {
+    width: 33.3%; /* Ensures equal spacing for 3 columns */
+    text-align: center;
+}
+/* Footer styles */
+footer {
+	background-color: #000066;
+	color: white;
+	padding: 20px;
+	text-align: center;
+}
+footer p {
+	font-size: 14px;
+	margin: 0;
+}
+/* Gradient styles */
+header {
+	background: linear-gradient(to bottom, #333 0%, #000066 100%);
+}
+nav a:hover {
+	background: linear-gradient(to bottom, #ffcc00 0%, #ff9900 100%);
+}
+section {
+	background: radial-gradient(circle, #fff 0%, #eee 100%);
+}
+.menu-item:hover {
+	background: linear-gradient(to bottom, #eee 0%, #fff 100%);
+	transform: translateY(-5px);
+}
+
+.menu-table th:hover{
+background: linear-gradient(to bottom, #eee 0%, #fff 100%);
+	transform: translateY(-5px);
+}
+
+.menu-table td:hover{
+background: linear-gradient(to bottom, #eee 0%, #fff 100%);
+}
+footer{
+	background: linear-gradient(to bottom, #333 0%, #000066 100%);
+}
+</style>
+<body><center>
+	<header>
+		<h1>Welcome to My Restaurant</h1>
+		<nav>
+			<a href="#h1">Home</a>
+			<a href="#m1">Menu</a>
+			<a href="#c1">Contact Us</a>
+		</nav>
+	</header>
+	
+	<main>
+<div>
+
+		<h2>About Us</h2>
+		<p>Welcome! We serve delicious, heartwarming food made with care. Come visit us and enjoy a great meal!</p>
+		<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/03/d9/62/ce/karavalli.jpg?w=900&h=500&s=1" alt="Restaurant Image" width=500px height=350px>
+</div>
+	</main>
+	<h2 id="m1"><u>MENU</u></h2>
+
+<section>
+<div class="menu-table">
+<table>
+<tr><td><img src="https://b.zmtcdn.com/data/pictures/chains/2/20172/ce0341e58cf96f163101b4dff77ed938.jpg?fit=around|960:500&crop=960:500;*,*" alt="Pizza image"></td>
+<td><img src="https://staticcookist.akamaized.net/wp-content/uploads/sites/22/2021/09/beef-burger.jpg?im=AspectCrop=(16,9);" alt="burger image"></td>
+<td><img src="https://s.lightorangebean.com/media/20240914160809/Spicy-Penne-Pasta_-done.png" alt="Pasta image"></td>
+</tr>
+</div>
+<div class="menu-table">
+<tr>
+<td><h3>Pizza</h3>
+	<p>Crust You Can Trust! <br> Enjoy Delicious Pizzas at the cheapest rates! </p></td>
+
+<td><h3>Burger</h3>
+	<p>Burgers are always a good idea. Embrace the juicy deliciousness of a perfectly grilled burger and more!</p></td>
+
+<td><h3>Pasta</h3>
+	<p>Authentic Pasta, Unforgettable Taste</p></td>
+</tr>
+</table>
+</div>
+</section>
+
+<footer>	
+<h1> Contact Us </h1>
+<p>Phone Number: 9448056789</p>
+<p>MyRestaurant@gmail.com</p>
+      
+<p>&copy; 2025 My Restaurant</p>
+</footer>
+</center></body>
+</html>
